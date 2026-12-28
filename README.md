@@ -11,7 +11,7 @@
 
 > **English:** A fan-made C++ remake of the NES classic *Battle City* for Windows, with the twist that two PCs play together over a LAN — one hosts, the other joins. Host-authoritative, deterministic simulation, 60 Hz.
 
-本项目由作者一人开发（源码文件头署名 `Lyp`，首版代码始于 2003 年），仓库内源码与像素资源随仓库一并以 [MIT 许可证](LICENSE) 发布。与任天堂无关，未使用官方 ROM 或官方素材。
+本项目由作者一人开发（源码文件头署名 `Lyp`，首版代码始于 2003 年），源码以 [MIT 许可证](LICENSE) 发布。与任天堂无关，未使用官方 ROM 或官方素材。
 
 ---
 
@@ -195,4 +195,4 @@ BattleCity/
 
 [MIT](LICENSE) © 2003–2026 ctcrst（CTCRST Entertainment）
 
-> 本项目为个人复刻练习，与任天堂（Nintendo）无关。原作《坦克大决战 / Battle City》版权归其权利人所有；本仓库中的代码与像素资源由作者自制并以 MIT 方式发布。
+> 本项目为个人复刻练习，与任天堂（Nintendo）无关。原作《坦克大决战 / Battle City》版权归其权利人所有。
